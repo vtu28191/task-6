@@ -1,0 +1,9 @@
+Array size = 3 
+Array elements = 10 20 30 
+Access index = 5 
+String = "JAVA" 
+Access character index = 10 
+String reference = null 
+Operation = length() 
+String value = "ABC123" 
+Conversion = Integer.parseInt()
